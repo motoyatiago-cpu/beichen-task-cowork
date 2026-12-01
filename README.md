@@ -9,7 +9,7 @@
 > 两款产品都是圆桌会共创出的**概念原型**，不是已经上线的商业服务；角色、成员资料与联系方式均按本人确认的范围公开。
 
 - **在线网站**：<https://beichen-group1-co-create.pages.dev/>
-- **代码仓库**：<https://github.com/motoyatiago-cpu/Co-create>
+- **代码仓库**：<https://github.com/motoyatiago-cpu/beichen-task-cowork>
 - **部署说明**：[docs/CLOUDFLARE_DEPLOYMENT.md](docs/CLOUDFLARE_DEPLOYMENT.md)
 
 ## 目录
